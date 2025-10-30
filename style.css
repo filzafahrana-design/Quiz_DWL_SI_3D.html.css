@@ -1,0 +1,91 @@
+body > header{
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    font-size: 20px;
+    padding: 100px 10px 10px 40px;
+}
+header p{color: white;} header h1{color: white;}
+.nav ul{
+    padding: 10px 15px;
+    word-spacing: 10pc;
+    font-weight: bold;
+    text-align: center;
+}
+.nav li{
+    margin: 5px;
+display: inline-block;
+}
+.nav a{
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav a:hover{
+    color: #ffffff;
+}
+nav {
+    background-color: grey;
+    padding: 1px;
+}
+main > div{
+    border: 1px solid grey;
+    font-size: 15px;
+    padding: 50px;
+    border-radius: 0px;
+}
+main{
+    display: grid;
+    padding-top: 2%;
+    grid-template-columns:2fr 1fr 1fr;
+    grid-template-rows:2fr 0fr 1fr 2fr 1fr 0fr ;
+    gap: 50px;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-bottom: 5%;
+    grid-template-areas:
+    'header header left'
+    'banner banner banner'
+    'right main main'
+    'bottom bottom footer'
+    'saya dia kamu'
+    'mereka mereka mereka'
+    ;
+}
+
+.sa {
+    background-color: black;
+    padding: 10px 10px 10px 10px;
+    background-image:repeating-linear-gradient(#444444 0, transparent 1px, transparent 100%), repeating-linear-gradient(90deg, #444444 0, transparent 1px, transparent 100%); background-size: 15px 15px; padding: 20px;
+}
+
+
+.item1{grid-area: header; background-color: black; color: white; background-image:repeating-linear-gradient(#444444 0, transparent 1px, transparent 100%), repeating-linear-gradient(90deg, #444444 0, transparent 1px, transparent 100%); background-size: 15px 15px; padding: 20px;}
+.item2{grid-area: left; background-color: whitesmoke}
+.item3{grid-area: banner; background-color: purple; color: white;}
+.item4{grid-area: right; background-color: whitesmoke;}
+.item5{grid-area: main; background-color: whitesmoke;}
+.item6{grid-area: bottom; background-color: whitesmoke;}
+.item7{grid-area: footer; background-color: whitesmoke;}
+.item8{grid-area: saya; background-color: whitesmoke;}
+.item9{grid-area: dia; background-color: whitesmoke;}
+.item10{grid-area: kamu; background-color: whitesmoke;}
+.item11{grid-area: mereka; background-color: whitesmoke;}
+
+@media(max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-rows: 3fr 0fr 1fr 2fr 1fr 0fr;
+        grid-template-areas: 
+        'header benner'
+        'main'
+        'right left'
+        'bottom footer'
+        'saya dia kamu'
+        'mereka';
+    }
+    body {
+        background-color: black;
+    }
+}
